@@ -1,0 +1,72 @@
+
+<?php
+require('../../header.php'); 
+
+?>
+
+
+<div class='container'>
+
+
+
+	<div class="l-form">
+		<form action="" class="form form_content">
+
+			<div class="form__div">
+				<input type="text" required name='cedula' id='cedula' class="form__input" placeholder=" ">
+				<label for=""   class="form__label">Filtrar por control de archivo </label>
+			</div>
+		</form>
+		<div class="table_content">
+			<h2>Consultar fichas</h2>
+
+			<table>
+				<thead>
+					<tr>
+
+						<th>Control de archivo</th>
+						<th>Numero catastral</th>
+
+						<th>Inscripcion catastral</th>
+						<th>Acción</th>
+					</tr>
+				</thead>
+				<tbody>
+
+
+					<tfoot>
+						<td colspan="7"></td>
+					</tfoot>    
+				</table>
+
+				<div class="content-paginacion">
+					<ul class="pagination">
+
+						<div class='boton_siguiente boton_atras'>
+							<
+						</div>
+
+
+						<div class='boton_siguiente boton_adelante'>
+							>
+						</div>
+
+					</ul>
+				</div>
+			</div>
+		</div>
+
+
+	</div>
+
+	<script src='http://localhost/sistema_alcaldia/assets/js/ficha/consultar_fichas_inicio.js'>
+
+	</script>
+
+
+	<?php
+
+	require('../../footer.php');
+
+
+	?>
